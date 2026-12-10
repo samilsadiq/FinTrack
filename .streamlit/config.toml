@@ -1,0 +1,6 @@
+# Local-only personal dashboard
+[server]
+address = "localhost"
+
+[browser]
+gatherUsageStats = false

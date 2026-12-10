@@ -1,0 +1,44 @@
+# Your bank accounts. `fintrack init` copies this file to data/accounts.toml — edit that copy, then run
+# `uv run fintrack init` again. One [[account]] block per account.
+#
+#   key                      short id you choose (letters, no spaces), used in commands
+#   name / institution       labels shown on the dashboard
+#   country / currency       2-letter country code, 3-letter currency (EUR, GBP, INR...)
+#   statement_format         file-import format for this bank, if you ever import statement files:
+#                              revolut | societe_generale | icici | none   (none = bank sync only)
+#   enable_banking_aspsp     the bank's exact name in Enable Banking (list them with
+#                              `uv run fintrack eb-banks --country FR`). Leave out for file-only accounts.
+#   enable_banking_country   country the bank is listed under in Enable Banking
+#   transfer_keywords        words in a description that mean "money moved to my own other account"
+
+[[account]]
+key = "revolut"
+name = "Revolut"
+institution = "Revolut"
+country = "FR"
+currency = "EUR"
+statement_format = "revolut"
+enable_banking_aspsp = "Revolut"
+enable_banking_country = "FR"
+transfer_keywords = []
+
+[[account]]
+key = "mainbank"
+name = "Main bank"
+institution = "Your bank"
+country = "FR"
+currency = "EUR"
+statement_format = "none"
+enable_banking_aspsp = "Société Générale"   # replace with your bank's exact Enable Banking name
+enable_banking_country = "FR"
+transfer_keywords = []
+
+# Example of a file-only account (no bank connection; drop statements in data/inbox/<key>/):
+# [[account]]
+# key = "icici"
+# name = "ICICI Savings"
+# institution = "ICICI Bank"
+# country = "IN"
+# currency = "INR"
+# statement_format = "icici"
+# transfer_keywords = []

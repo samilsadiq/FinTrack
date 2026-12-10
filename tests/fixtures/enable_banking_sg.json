@@ -1,0 +1,93 @@
+{
+  "transactions": [
+    {
+      "transaction_id": "sg-tx-0006",
+      "booking_date": "2026-11-24",
+      "status": "BOOK",
+      "transaction_amount": {
+        "currency": "EUR",
+        "amount": "19.99"
+      },
+      "credit_debit_indicator": "DBIT",
+      "creditor": {
+        "name": "FREE MOBILE"
+      },
+      "remittance_information": [
+        "PRLV SEPA FREE MOBILE ECH/241126"
+      ]
+    },
+    {
+      "transaction_id": "sg-tx-0005",
+      "booking_date": "2026-11-20",
+      "status": "BOOK",
+      "transaction_amount": {
+        "currency": "EUR",
+        "amount": "245.00"
+      },
+      "credit_debit_indicator": "CRDT",
+      "debtor": {
+        "name": "CAF DE PARIS"
+      },
+      "remittance_information": [
+        "AIDE LOGEMENT"
+      ]
+    },
+    {
+      "transaction_id": "sg-tx-0004",
+      "booking_date": "2026-11-15",
+      "status": "BOOK",
+      "transaction_amount": {
+        "currency": "EUR",
+        "amount": "34.60"
+      },
+      "credit_debit_indicator": "DBIT",
+      "creditor": {
+        "name": "MONOPRIX PARIS 15"
+      },
+      "remittance_information": [
+        "CARTE X1234 14/11"
+      ],
+      "balance_after_transaction": {
+        "balance_amount": {
+          "currency": "EUR",
+          "amount": "2125.40"
+        }
+      }
+    },
+    {
+      "transaction_id": "sg-tx-0007",
+      "booking_date": null,
+      "status": "PDNG",
+      "transaction_amount": {
+        "currency": "EUR",
+        "amount": "60.00"
+      },
+      "credit_debit_indicator": "DBIT",
+      "creditor": {
+        "name": "EDF"
+      },
+      "remittance_information": [
+        "PRLV EDF"
+      ]
+    }
+  ],
+  "continuation_key": null,
+  "balances": [
+    {
+      "balance_type": "ITAV",
+      "balance_amount": {
+        "currency": "EUR",
+        "amount": "2400.00"
+      },
+      "reference_date": "2026-11-24"
+    },
+    {
+      "balance_type": "CLBD",
+      "balance_amount": {
+        "currency": "EUR",
+        "amount": "2350.41"
+      },
+      "reference_date": "2026-11-24"
+    }
+  ]
+}

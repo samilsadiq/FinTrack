@@ -1,0 +1,25 @@
+
+[[account]]
+key = "icici"
+name = "ICICI Savings"
+institution = "ICICI Bank"
+country = "IN"
+currency = "INR"
+statement_format = "icici"
+transfer_keywords = ["REVOLUT"]
+
+[[account]]
+key = "revolut"
+name = "Revolut"
+institution = "Revolut"
+country = "FR"
+currency = "EUR"
+statement_format = "revolut"
+
+[[account]]
+key = "sg"
+name = "Société Générale"
+institution = "Société Générale"
+country = "FR"
+currency = "EUR"
+statement_format = "societe_generale"

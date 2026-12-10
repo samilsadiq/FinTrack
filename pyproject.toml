@@ -1,0 +1,35 @@
+[project]
+name = "fintrack"
+version = "0.1.0"
+description = "Local-first personal finance tracker"
+requires-python = ">=3.12"
+dependencies = [
+    "streamlit",
+    "plotly",
+    "pandas",
+    "httpx",
+    "pyjwt[crypto]",
+    "xlrd",
+    "openpyxl",
+    "python-dotenv",
+    "pdfplumber>=0.11.11",
+]
+
+[project.optional-dependencies]
+llm = ["anthropic"]
+
+[project.scripts]
+fintrack = "fintrack.cli:main"
+
+[dependency-groups]
+dev = ["pytest"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/fintrack"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
